@@ -750,6 +750,7 @@
 | [0393-utf-8-validation](https://github.com/AbhishekGrover1/Leetcode/tree/master/0393-utf-8-validation) |
 | [0436-find-right-interval](https://github.com/AbhishekGrover1/Leetcode/tree/master/0436-find-right-interval) |
 | [0457-circular-array-loop](https://github.com/AbhishekGrover1/Leetcode/tree/master/0457-circular-array-loop) |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/AbhishekGrover1/Leetcode/tree/master/0494-target-sum) |
 | [0498-diagonal-traverse](https://github.com/AbhishekGrover1/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/AbhishekGrover1/Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -814,6 +815,7 @@
 |  |
 | ------- |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/AbhishekGrover1/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -846,6 +848,7 @@
 |  |
 | ------- |
 | [0436-find-right-interval](https://github.com/AbhishekGrover1/Leetcode/tree/master/0436-find-right-interval) |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -854,4 +857,24 @@
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/AbhishekGrover1/Leetcode/tree/master/0542-01-matrix) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
