@@ -691,6 +691,7 @@
 | [0391-perfect-rectangle](https://github.com/AbhishekGrover1/Leetcode/tree/master/0391-perfect-rectangle) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/AbhishekGrover1/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0457-circular-array-loop](https://github.com/AbhishekGrover1/Leetcode/tree/master/0457-circular-array-loop) |
+| [0771-jewels-and-stones](https://github.com/AbhishekGrover1/Leetcode/tree/master/0771-jewels-and-stones) |
 ## Linked List
 |  |
 | ------- |
@@ -714,6 +715,7 @@
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/AbhishekGrover1/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AbhishekGrover1/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0466-count-the-repetitions](https://github.com/AbhishekGrover1/Leetcode/tree/master/0466-count-the-repetitions) |
+| [0771-jewels-and-stones](https://github.com/AbhishekGrover1/Leetcode/tree/master/0771-jewels-and-stones) |
 ## Bit Manipulation
 |  |
 | ------- |
