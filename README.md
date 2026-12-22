@@ -787,6 +787,7 @@
 |  |
 | ------- |
 | [0388-longest-absolute-file-path](https://github.com/AbhishekGrover1/Leetcode/tree/master/0388-longest-absolute-file-path) |
+| [0547-number-of-provinces](https://github.com/AbhishekGrover1/Leetcode/tree/master/0547-number-of-provinces) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -859,6 +860,7 @@
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/AbhishekGrover1/Leetcode/tree/master/0542-01-matrix) |
+| [0547-number-of-provinces](https://github.com/AbhishekGrover1/Leetcode/tree/master/0547-number-of-provinces) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -879,4 +881,12 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/AbhishekGrover1/Leetcode/tree/master/0493-reverse-pairs) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/AbhishekGrover1/Leetcode/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/AbhishekGrover1/Leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
