@@ -726,6 +726,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AbhishekGrover1/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/AbhishekGrover1/Leetcode/tree/master/0461-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/AbhishekGrover1/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/AbhishekGrover1/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Sorting
 |  |
 | ------- |
@@ -759,6 +760,7 @@
 | [0498-diagonal-traverse](https://github.com/AbhishekGrover1/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/AbhishekGrover1/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/AbhishekGrover1/Leetcode/tree/master/0542-01-matrix) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/AbhishekGrover1/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Randomized
 |  |
 | ------- |
